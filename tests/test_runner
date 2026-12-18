@@ -1,0 +1,4 @@
+```bash
+#!/bin/bash
+make && ./bin/columnstore_test && ./bin/compression_test && ./bin/query_executor_test
+```
